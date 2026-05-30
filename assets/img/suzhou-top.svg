@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="t-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F0E0"/>
+      <stop offset="1" stop-color="#E7DBBF"/>
+    </linearGradient>
+    <filter id="t-soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="780" height="400" fill="url(#t-sky)"/>
+
+  <!-- ink mountains -->
+  <path d="M0,200 Q160,140 320,190 T620,170 T780,200 L780,260 L0,260 Z"
+        fill="#9AA894" opacity="0.4" filter="url(#t-soft)"/>
+
+  <!-- pagoda -->
+  <g opacity="0.45" fill="#7E8C7A">
+    <rect x="120" y="120" width="34" height="120"/>
+    <rect x="114" y="120" width="46" height="8"/>
+    <rect x="111" y="148" width="52" height="8"/>
+    <rect x="108" y="178" width="58" height="8"/>
+    <rect x="106" y="210" width="62" height="8"/>
+    <path d="M137,98 L126,124 L148,124 Z"/>
+  </g>
+
+  <!-- water + bridge -->
+  <rect x="0" y="260" width="780" height="140" fill="#A9B8AB"/>
+  <path d="M480,265 Q600,180 720,265 L720,290 Q600,210 480,290 Z"
+        fill="#C9BE9E" stroke="#A7997A" stroke-width="2"/>
+  <g stroke="#F3EBD8" stroke-width="2" opacity="0.4" fill="none">
+    <path d="M40,320 Q140,312 240,320 T440,320 T640,320 T780,320"/>
+    <path d="M20,360 Q140,352 260,360 T500,360 T740,360"/>
+  </g>
+
+  <!-- petals -->
+  <g fill="#E6C2BD" opacity="0.8">
+    <circle cx="300" cy="80" r="5"/>
+    <circle cx="540" cy="60" r="6"/>
+    <circle cx="420" cy="110" r="4"/>
+  </g>
+</svg>

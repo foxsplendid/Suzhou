@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1388" viewBox="0 0 780 1388" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F0E0"/>
+      <stop offset="0.45" stop-color="#F3EBD8"/>
+      <stop offset="1" stop-color="#E7DBBF"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFD6CB"/>
+      <stop offset="1" stop-color="#9FB0A2"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.28" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="softer"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <!-- paper sky -->
+  <rect width="780" height="1388" fill="url(#sky)"/>
+  <rect width="780" height="1388" fill="url(#halo)"/>
+
+  <!-- distant ink mountains -->
+  <path d="M0,300 Q150,230 300,290 T600,270 T780,300 L780,360 L0,360 Z"
+        fill="#B9C2B4" opacity="0.35" filter="url(#softer)"/>
+  <path d="M0,340 Q200,290 420,330 T780,330 L780,400 L0,400 Z"
+        fill="#9AA894" opacity="0.3" filter="url(#softer)"/>
+
+  <!-- North Temple Pagoda (北寺塔) silhouette, far right -->
+  <g opacity="0.42" filter="url(#soft)" fill="#7E8C7A">
+    <rect x="624" y="250" width="44" height="150"/>
+    <g>
+      <rect x="616" y="250" width="60" height="9"/>
+      <rect x="612" y="280" width="68" height="9"/>
+      <rect x="610" y="312" width="72" height="9"/>
+      <rect x="608" y="346" width="76" height="9"/>
+      <rect x="606" y="382" width="80" height="9"/>
+    </g>
+    <path d="M646,222 L632,254 L660,254 Z"/>
+    <rect x="643" y="200" width="6" height="26"/>
+  </g>
+
+  <!-- willow branches, top-left -->
+  <g stroke="#7E8C7A" stroke-width="2.5" fill="none" opacity="0.5">
+    <path d="M70,160 C120,260 90,420 150,560"/>
+    <path d="M70,160 C40,300 60,460 30,600"/>
+    <path d="M110,180 C150,300 130,450 170,580"/>
+  </g>
+  <g fill="#8FA07F" opacity="0.55">
+    <ellipse cx="150" cy="560" rx="5" ry="13"/>
+    <ellipse cx="30" cy="600" rx="5" ry="13"/>
+    <ellipse cx="170" cy="580" rx="5" ry="13"/>
+    <ellipse cx="100" cy="430" rx="4" ry="11"/>
+    <ellipse cx="60" cy="470" rx="4" ry="11"/>
+  </g>
+
+  <!-- water surface -->
+  <rect x="0" y="760" width="780" height="628" fill="url(#water)"/>
+  <g stroke="#F3EBD8" stroke-width="2" opacity="0.4" fill="none">
+    <path d="M40,860 Q120,852 200,860 T360,860 T520,860 T700,860"/>
+    <path d="M80,940 Q160,932 240,940 T400,940 T560,940 T740,940"/>
+    <path d="M20,1030 Q120,1022 220,1030 T420,1030 T620,1030 T780,1030"/>
+    <path d="M60,1140 Q160,1132 260,1140 T460,1140 T660,1140"/>
+  </g>
+
+  <!-- arched stone bridge (小桥) -->
+  <g fill="#C9BE9E" stroke="#A7997A" stroke-width="2">
+    <path d="M250,770 Q390,640 530,770 L530,800 Q390,690 250,800 Z"/>
+    <path d="M300,786 Q390,720 480,786 L480,800 Q390,742 300,800 Z" fill="#E7DBBF" stroke="none" opacity="0.6"/>
+  </g>
+  <!-- bridge reflection -->
+  <g fill="#8FA08E" opacity="0.25" filter="url(#soft)">
+    <path d="M250,802 Q390,930 530,802 L530,820 Q390,910 250,820 Z"/>
+  </g>
+
+  <!-- riverside houses (白墙黛瓦) -->
+  <g>
+    <rect x="120" y="660" width="120" height="110" fill="#F3EFE4"/>
+    <rect x="120" y="648" width="120" height="20" fill="#6B6258"/>
+    <rect x="150" y="700" width="22" height="30" fill="#8A8478"/>
+    <rect x="195" y="700" width="22" height="30" fill="#8A8478"/>
+
+    <rect x="540" y="640" width="140" height="130" fill="#EFEAE0"/>
+    <rect x="540" y="628" width="140" height="20" fill="#6B6258"/>
+    <rect x="575" y="690" width="26" height="36" fill="#8A8478"/>
+    <rect x="625" y="690" width="26" height="36" fill="#8A8478"/>
+  </g>
+  <!-- house reflections -->
+  <g opacity="0.2" filter="url(#soft)">
+    <rect x="120" y="772" width="120" height="70" fill="#D9D2C2"/>
+    <rect x="540" y="772" width="140" height="80" fill="#D9D2C2"/>
+  </g>
+
+  <!-- rowing boat (摇橹船) -->
+  <g>
+    <path d="M340,1080 Q390,1110 470,1082 Q450,1108 390,1112 Q355,1110 340,1080 Z"
+          fill="#5A4B3A"/>
+    <path d="M360,1072 Q400,1064 440,1072" stroke="#3D3326" stroke-width="3" fill="none"/>
+    <line x1="455" y1="1080" x2="500" y2="1040" stroke="#3D3326" stroke-width="3"/>
+  </g>
+
+  <!-- cherry blossom petals -->
+  <g fill="#E6C2BD">
+    <circle cx="220" cy="240" r="6" opacity="0.8"/>
+    <circle cx="260" cy="300" r="5" opacity="0.7"/>
+    <circle cx="180" cy="350" r="4" opacity="0.6"/>
+    <circle cx="500" cy="200" r="5" opacity="0.7"/>
+    <circle cx="560" cy="160" r="6" opacity="0.8"/>
+    <circle cx="600" cy="500" r="4" opacity="0.6"/>
+    <circle cx="320" cy="180" r="4" opacity="0.6"/>
+  </g>
+
+  <!-- faint ink wash strokes for atmosphere -->
+  <g opacity="0.06" fill="#2E2C28">
+    <ellipse cx="390" cy="500" rx="320" ry="120" filter="url(#softer)"/>
+  </g>
+</svg>
